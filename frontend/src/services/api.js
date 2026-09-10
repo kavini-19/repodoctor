@@ -43,6 +43,11 @@ export function apiError(err) {
     }
     return JSON.stringify(err.response.data.detail);
   }
-  if (err.request) return "Network error - is the backend running?";
+  if (err.request) {
+    if (!import.meta.env.VITE_API_URL && window.location.hostname !== "localhost" && window.location.hostname !== "127.0.0.1") {
+      return "Backend URL not configured! Set VITE_API_URL in Vercel settings to your backend URL (e.g. https://your-backend.onrender.com).";
+    }
+    return "Network error - is the backend running?";
+  }
   return err.message || "An unexpected error occurred.";
 }

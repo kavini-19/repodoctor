@@ -1,5 +1,7 @@
 # RepoDoctor AI — AI-Powered GitHub Repository Health Analyzer
 
+🚀 **Live Demo**: [https://repodoctor.vercel.app](https://repodoctor.vercel.app)
+
 A production-ready, full-stack web application that diagnoses the health of any
 public GitHub repository using AI. Paste a repo URL, register an account, and
 get an instant health report with scores, problems, AI solutions, an
